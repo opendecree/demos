@@ -1,9 +1,9 @@
 module github.com/opendecree/demos/quickstart/service
 
-go 1.25.0
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/opendecree/decree/sdk/configwatcher v0.12.0-alpha.5
 	github.com/opendecree/decree/sdk/grpctransport v0.12.0-alpha.5
 	google.golang.org/grpc v1.80.0
