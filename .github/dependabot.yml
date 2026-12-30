@@ -14,9 +14,9 @@ updates:
           - minor
           - patch
     ignore:
-      # quickstart/service is go 1.24; grpc 1.81+ requires go 1.25.
+      # quickstart/service is go 1.25; grpc 1.85+ requires go 1.26.
       - dependency-name: "google.golang.org/grpc"
-        versions: [">=1.81.0"]
+        versions: [">=1.85.0"]
 
   - package-ecosystem: docker
     directory: /quickstart/service
