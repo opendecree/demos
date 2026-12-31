@@ -231,11 +231,11 @@ docker compose down -v
 |---------|-------|-------|---------|
 | postgres | `postgres:17` | (internal) | Schema, config, and audit storage |
 | redis | `redis:7` | (internal) | Cache invalidation + real-time pub/sub |
-| migrate | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Runs DB migrations (creates the `decree_app` role), then exits |
-| decree-server | `ghcr.io/opendecree/decree:0.12.0-alpha.4` | 8080 | Core config management |
-| seed-schema | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Step 1: imports saas-ecommerce schema |
-| seed-tenant1 | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Step 2: provisions tenant1 config |
-| seed-tenant2 | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Step 3: provisions tenant2 config |
+| migrate | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Runs DB migrations (creates the `decree_app` role), then exits |
+| decree-server | `ghcr.io/opendecree/decree:0.12.0-alpha.6` | 8080 | Core config management |
+| seed-schema | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Step 1: imports saas-ecommerce schema |
+| seed-tenant1 | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Step 2: provisions tenant1 config |
+| seed-tenant2 | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Step 3: provisions tenant2 config |
 | admin | `ghcr.io/opendecree/decree-ui:0.2.0-alpha.2` | 3000 | Admin GUI (full mode, superadmin) |
 
 ### Seed files
