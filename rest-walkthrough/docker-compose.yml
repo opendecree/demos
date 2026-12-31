@@ -36,7 +36,7 @@ services:
   # every connection), so migrations must run before the server starts. The
   # decree CLI image bundles them.
   migrate:
-    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.6
     depends_on:
       postgres:
         condition: service_healthy
@@ -45,7 +45,7 @@ services:
     command: ["migrate", "up"]
 
   decree-server:
-    image: ghcr.io/opendecree/decree:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree:0.12.0-alpha.6
     depends_on:
       postgres:
         condition: service_healthy

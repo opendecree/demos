@@ -54,7 +54,7 @@ services:
   # be migrated before the server starts, so decree-server waits for this to
   # finish. Uses the decree CLI image, which bundles the migrations.
   migrate:
-    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.6
     depends_on:
       postgres:
         condition: service_healthy
@@ -66,7 +66,7 @@ services:
   # The core config management service.
   # Exposes gRPC (:9090) for SDKs and REST (:8080) for the admin UI / curl.
   decree-server:
-    image: ghcr.io/opendecree/decree:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree:0.12.0-alpha.6
     depends_on:
       postgres:
         condition: service_healthy
@@ -97,7 +97,7 @@ services:
   # This mirrors what a real app does at deploy time: publish the schema
   # independently of any tenant or config values.
   seed-schema:
-    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.6
     depends_on:
       decree-server:
         condition: service_started
@@ -113,7 +113,7 @@ services:
   # This mirrors what a tenant's deployment pipeline does — independently of
   # the application that owns the schema.
   seed-acme:
-    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.6
     depends_on:
       seed-schema:
         condition: service_completed_successfully
@@ -127,7 +127,7 @@ services:
   # Same schema, independent config. Shows N tenants sharing one schema
   # with per-tenant config values — no schema duplication needed.
   seed-globex:
-    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.4
+    image: ghcr.io/opendecree/decree-cli:0.12.0-alpha.6
     depends_on:
       seed-schema:
         condition: service_completed_successfully

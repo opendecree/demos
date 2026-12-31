@@ -183,11 +183,11 @@ docker compose down -v
 |---------|-------|-------|---------|
 | postgres | `postgres:17` | (internal) | Schema, config, and audit storage |
 | redis | `redis:7` | (internal) | Cache invalidation + real-time pub/sub |
-| migrate | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Runs DB migrations (creates the `decree_app` role), then exits |
-| decree-server | `ghcr.io/opendecree/decree:0.12.0-alpha.4` | (internal) | Core config management |
-| seed-schema | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Step 1: imports payroll schema |
-| seed-acme | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Step 2: provisions acme config |
-| seed-globex | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.4` | — | Step 3: provisions globex config |
+| migrate | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Runs DB migrations (creates the `decree_app` role), then exits |
+| decree-server | `ghcr.io/opendecree/decree:0.12.0-alpha.6` | (internal) | Core config management |
+| seed-schema | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Step 1: imports payroll schema |
+| seed-acme | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Step 2: provisions acme config |
+| seed-globex | `ghcr.io/opendecree/decree-cli:0.12.0-alpha.6` | — | Step 3: provisions globex config |
 | admin | `ghcr.io/opendecree/decree-ui:0.2.0-alpha.2` | 3000 | Admin GUI (nginx + React SPA) |
 | payroll-service | Built from `./service` | 4000 | Demo app (Go + WebSocket) |
 
