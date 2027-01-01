@@ -79,8 +79,8 @@ We'd love that. Check out [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and 
 ## What's Next?
 
 - [OpenDecree](https://github.com/opendecree/decree) — the core service, CLI, and Go SDKs
-- [Python SDK](https://github.com/opendecree/decree-python) — `pip install opendecree`
-- [TypeScript SDK](https://github.com/opendecree/decree-typescript) — `npm install @opendecree/sdk`
+- [Python SDK](https://github.com/opendecree/decree-python) — `pip install "opendecree>=0.4.0a2"`
+- [TypeScript SDK](https://github.com/opendecree/decree-typescript) — `npm install @opendecree/sdk@alpha`
 - [Admin GUI](https://github.com/opendecree/decree-ui) — browser-based config management
 
 ## Questions?
